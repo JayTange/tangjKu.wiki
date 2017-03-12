@@ -1,0 +1,1 @@
+- 编译器遇到 import语句后，它会搜索由CLASSPATH 指定的目录，查找子目录 com\bruceeckel\util，然后查找名称适当的已编译文件（对于Vector 是Vector.class，对于 List 则是List.class）。注意Vector 和List 内无论类还是需要的方法都必须设为public。
