@@ -5,6 +5,7 @@
 - [Why we use Ibatis][4]
 - [对称加密算法][5]
 - [摘要算法大总结][6]
+
 [1]:https://github.com/JayTange/tangjKu/wiki/byte%E6%95%B0%E7%BB%84%E8%BD%AC16%E8%BF%9B%E5%88%B6%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BE%93%E5%87%BA%E7%9A%84%E6%96%B9%E6%B3%95
 [2]:https://github.com/JayTange/tangjKu/wiki/MD5%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86
 [3]:https://github.com/JayTange/tangjKu/wiki/RSA%E7%AE%97%E6%B3%95%E7%AE%80%E7%AD%94%E4%BB%8B%E7%BB%8D
