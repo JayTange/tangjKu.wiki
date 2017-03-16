@@ -6,6 +6,7 @@
 - [对称加密算法][5]
 - [摘要算法大总结][6]
 - [数字签名和数字信封的讲解][7]
+- [PKCS标准][8]
 
 [1]:https://github.com/JayTange/tangjKu/wiki/byte%E6%95%B0%E7%BB%84%E8%BD%AC16%E8%BF%9B%E5%88%B6%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BE%93%E5%87%BA%E7%9A%84%E6%96%B9%E6%B3%95
 [2]:https://github.com/JayTange/tangjKu/wiki/MD5%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86
@@ -14,3 +15,4 @@
 [5]:https://github.com/JayTange/tangjKu/wiki/%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E7%9A%84%E5%AD%A6%E4%B9%A0
 [6]:https://github.com/JayTange/tangjKu/wiki/%E6%91%98%E8%A6%81%E7%AE%97%E6%B3%95%E6%80%BB%E7%BB%93
 [7]:http://www.cnblogs.com/franson-2016/p/5520675.html
+[8]:http://falchion.iteye.com/blog/1472453
