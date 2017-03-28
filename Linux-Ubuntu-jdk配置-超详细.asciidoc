@@ -25,4 +25,4 @@
 #### 五、查看
 输入java-version
 
-[http://www.cnblogs.com/007sx/p/5995064.html]
+[http://www.cnblogs.com/007sx/p/5995064.html][]
