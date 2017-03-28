@@ -23,7 +23,7 @@
  
 
 #### 五、查看
--输入java-version
--详情可查看：[1]
+- 输入java-version
+- [详情可查看][1]
 
 [1]:http://www.cnblogs.com/007sx/p/5995064.html
