@@ -9,6 +9,7 @@
 - [PKCS标准][8]
 - [java多线程][9]
 - [java socket编程][10]
+- [mysql双击热备][11]
 
 [1]:https://github.com/JayTange/tangjKu/wiki/byte%E6%95%B0%E7%BB%84%E8%BD%AC16%E8%BF%9B%E5%88%B6%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BE%93%E5%87%BA%E7%9A%84%E6%96%B9%E6%B3%95
 [2]:https://github.com/JayTange/tangjKu/wiki/MD5%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86
@@ -20,3 +21,4 @@
 [8]:http://falchion.iteye.com/blog/1472453
 [9]:http://blog.csdn.net/gf771115/article/details/51682561
 [10]:http://tech.163.com/06/0410/09/2EBABUD20009159T_all.html
+[11]:http://blog.csdn.net/binyao02123202/article/details/19323399
