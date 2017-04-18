@@ -1,0 +1,6 @@
+- 关键字volatile是线程同步的轻量级实现，所以volatile性能要比synchronized要好，并且volatile只能修饰语变量，二synchronized可以修饰方法
+以及代码块。随着jdk版本的更新，synchronized关键字在执行效率上得到很大提升，在开发中synchronized关键字的比率还是比较大的
+- 多线程访问volatile不会发生阻塞，二synchronized会发生阻塞
+- volatile能保证数据的可见性。但不能保证原子性；而synchronized可以保证原子性，也可以间接保证可见性，因为他会将私有内存和公共内存的数据作同步
+- 最后重申，volatile解决的是变量在多个线程之间的可见性；而synchronized关键字解决的是多个线程访问资源的同步性。、
+- 线程安全包含原子性和可见性两个方面，java同步机制都是围绕着两个方面来保证线程安全的
