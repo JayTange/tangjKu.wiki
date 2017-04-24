@@ -14,6 +14,7 @@
 - [Collection 学习][13]
 - [MyBatis学习][14]
 - [socket概念理解][15]
+- [SSL简介][16]
 
 [1]:https://github.com/JayTange/tangjKu/wiki/byte%E6%95%B0%E7%BB%84%E8%BD%AC16%E8%BF%9B%E5%88%B6%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BE%93%E5%87%BA%E7%9A%84%E6%96%B9%E6%B3%95
 [2]:https://github.com/JayTange/tangjKu/wiki/MD5%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86
@@ -30,3 +31,4 @@
 [13]:http://blog.csdn.net/mra__s__/article/details/55517204
 [14]:http://blog.csdn.net/tzs_1041218129/article/details/53404326
 [15]:http://www.cnblogs.com/rocomp/p/4790340.html
+[16]:https://zh.wikipedia.org/wiki/%E5%82%B3%E8%BC%B8%E5%B1%A4%E5%AE%89%E5%85%A8%E5%8D%94%E8%AD%B0
