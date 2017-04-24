@@ -1,4 +1,5 @@
 # 目录
+- [问题与总结][17]
 - [将byte数组转成16进制字符串][1]
 - [MD5简介][2]
 - [RSA算法原理介绍][3]
@@ -32,3 +33,4 @@
 [14]:http://blog.csdn.net/tzs_1041218129/article/details/53404326
 [15]:http://www.cnblogs.com/rocomp/p/4790340.html
 [16]:https://zh.wikipedia.org/wiki/%E5%82%B3%E8%BC%B8%E5%B1%A4%E5%AE%89%E5%85%A8%E5%8D%94%E8%AD%B0
+[17]:https://github.com/JayTange/tangjKu/wiki/%E9%97%AE%E9%A2%98%E4%B8%8E%E8%A7%A3%E5%86%B3%EF%BC%88%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0%EF%BC%89
