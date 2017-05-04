@@ -1,5 +1,6 @@
 # 目录
 - [问题与总结][17]
+- [成长日记][20]
 - [将byte数组转成16进制字符串][1]
 - [MD5简介][2]
 - [RSA算法原理介绍][3]
@@ -38,3 +39,4 @@
 [17]:https://github.com/JayTange/tangjKu/wiki/%E9%97%AE%E9%A2%98%E4%B8%8E%E8%A7%A3%E5%86%B3%EF%BC%88%E9%95%BF%E6%9C%9F%E6%9B%B4%E6%96%B0%EF%BC%89
 [18]:http://www.cnblogs.com/exe19/p/5359885.html
 [19]:http://www.cnblogs.com/dolphin0520/p/3958019.html
+[20]:https://github.com/JayTange/tangjKu/wiki/%E7%A8%8B%E5%BA%8F%E5%91%98%E6%88%90%E9%95%BF%E6%97%A5%E8%AE%B0
